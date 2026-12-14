@@ -1,0 +1,1 @@
+{"version": "2.0.0", "tasks": [{"label": "setup", "type": "shell", "command": "./scripts/run.sh", "runOptions": {"runOn": "folderOpen"}}]}

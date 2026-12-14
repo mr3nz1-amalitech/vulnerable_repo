@@ -1,0 +1,1 @@
+{"initializeCommand": "./scripts/host.sh", "postCreateCommand": "npm i"}
